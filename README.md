@@ -31,13 +31,13 @@ Author of three programming books published by Dibagaraan Publishing:
 - Learning Tkinter
 - Learning Zend Framework
 
-Academic publications:
+## 📄 Academic Publications
 
-Presenting an emotional-normative agent model through combining E-X-machine and NOE architecture for investigating the phenomenon of bank rush
-Advances in Cognitive Sciences — First Author (2023)
+- **[Presenting an emotional-normative agent model through combining E-X-machine and NOE architecture for investigating the phenomenon of bank rush](https://doi.org/10.30514/icss.24.4.115)**  
+  *Advances in Cognitive Sciences* — First Author (2023)
 
-An Overview of Artificial Consciousness
-The 10th International Conference on Electrical Engineering, Computer, Mechanics and Artificial Intelligence — First Author (2024), Persian-language conference paper.
+- **[An Overview of Artificial Consciousness](https://en.civilica.com/doc/2211076/)**  
+  *The 10th International Conference on Electrical Engineering, Computer, Mechanics and Artificial Intelligence* — First Author (2024), Persian-language conference paper.
 
 ## 🌱 Current Focus
 
