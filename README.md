@@ -55,6 +55,7 @@ Exploring research questions in Artificial Intelligence and Cognitive Science, w
 - [GitHub](https://github.com/nariman-z-k)
 - [ORCID](https://orcid.org/0000-0002-8508-8851)
 - [Google Scholar](https://scholar.google.com/citations?user=wk-bIJ4AAAAJ)
+- 📧 Email: [nariman.z.k@outlook.com](mailto:nariman.z.k@outlook.com)
 ---
 
 *Interested in research discussions, academic collaboration, and connecting with people working on intelligent and autonomous systems.*
