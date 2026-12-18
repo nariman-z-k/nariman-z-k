@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Nariman 👋
 
-<!--
-**nariman-z-k/nariman-z-k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Independent Researcher | Artificial Intelligence | Cognitive Science
 
-Here are some ideas to get you started:
+I am an independent researcher with a Master's degree in Software Engineering, interested in understanding intelligent behavior, autonomous systems, and the cognitive foundations of artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background combines software engineering, programming education, and technical authorship. I have authored three programming books and have experience teaching software development and artificial intelligence.
+
+## 🔬 Research Interests
+
+- Artificial Intelligence
+- Cognitive Science
+- Intelligent Agents
+- Cognitive Architectures
+- Autonomous Systems
+- Artificial Consciousness
+- Reinforcement Learning
+
+## 💻 Technical Background
+
+- **Programming Languages:** Python, Java, PHP, JavaScript
+- **AI & Machine Learning:** Machine Learning, Deep Learning, Reinforcement Learning
+- **Web Development:** React, Node.js, Express.js, Laravel
+- **Software Development:** Object-Oriented Programming, Software Design, Application Development
+
+## 📚 Publications & Books
+
+Author of three programming books published by Dibagaraan Publishing:
+
+- PHP 8 Programming
+- Learning Tkinter
+- Learning Zend Framework
+
+Academic publications:
+
+- *Presenting an emotional-normative agent model through combining E-X-machine and NOE architecture for investigating the phenomenon of bank rush.*
+- *An Overview of Artificial Consciousness* (Conference Paper, Persian)
+
+## 🌱 Current Focus
+
+Exploring research questions in Artificial Intelligence and Cognitive Science, with particular interest in intelligent agents, autonomy, and the mechanisms underlying intelligent behavior.
+
+## 🔗 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/nariman-zaeim-kohan-321290272/)
+- [GitHub](https://github.com/nariman-z-k)
+
+---
+
+*Interested in research discussions, academic collaboration, and connecting with people working on intelligent and autonomous systems.*
