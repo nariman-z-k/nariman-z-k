@@ -6,6 +6,12 @@ I am an independent researcher with a Master's degree in Software Engineering, i
 
 My background combines software engineering, programming education, and technical authorship. I have authored three programming books and have experience teaching software development and artificial intelligence.
 
+## 🌐 Personal Website
+
+Visit my personal website for information about my research interests, academic publications, books, and professional background.
+
+[ nariman-z-k.github.io ](https://nariman-z-k.github.io)
+
 ## 🔬 Research Interests
 
 - Artificial Intelligence
