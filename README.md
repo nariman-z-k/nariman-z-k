@@ -44,7 +44,7 @@ Exploring research questions in Artificial Intelligence and Cognitive Science, w
 
 - [LinkedIn](https://www.linkedin.com/in/nariman-zaeim-kohan-321290272/)
 - [GitHub](https://github.com/nariman-z-k)
-
+- [ORCID](https://orcid.org/0000-0002-8508-8851)
 ---
 
 *Interested in research discussions, academic collaboration, and connecting with people working on intelligent and autonomous systems.*
